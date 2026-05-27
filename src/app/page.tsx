@@ -3,7 +3,7 @@
 import { useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useStore } from '@/store/useStore';
-import { IslamicHeader } from '@/components/IslamicHeader';
+import { HeroSection } from '@/components/HeroSection';
 import { StatsBar } from '@/components/StatsBar';
 import { CategoriesGrid } from '@/components/CategoriesGrid';
 import { QuickAccess } from '@/components/QuickAccess';
@@ -45,7 +45,7 @@ export default function Home() {
 
       {/* Main Content */}
       <div
-        className={`max-w-lg mx-auto px-4 pt-4 ${
+        className={`max-w-lg mx-auto px-4 pt-0 ${
           openCategory ? 'pointer-events-none' : ''
         }`}
         style={{
@@ -64,8 +64,10 @@ export default function Home() {
               transition={{ duration: 0.12 }}
               className="space-y-6"
             >
-              <IslamicHeader />
-              <StatsBar />
+              <HeroSection />
+              <div className="-mt-2">
+                <StatsBar />
+              </div>
               <div>
                 <h2
                   className="text-base font-bold text-[#0D3B2E] dark:text-[#E8D5A3] mb-3"
