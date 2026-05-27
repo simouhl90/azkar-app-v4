@@ -38,7 +38,7 @@ export function HeroSection() {
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.2, ease: 'easeOut' }}
-      className="relative overflow-hidden rounded-3xl -mx-4"
+      className="relative overflow-hidden -mx-4"
     >
       {/* Background Image */}
       <div
